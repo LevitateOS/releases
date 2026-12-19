@@ -1,24 +1,30 @@
 {
   "base": {
-    "sha256": "7148dade2f5de3a4d79b6eeb14f3678e3c68ba883e5efdaa2537aee3a787c766",
-    "size": 913276508,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/base.tar.zst"
+    "sha256": "201ff710ceec559593221329c0c3be16e2ef61eb7bb6bad1d4f9881bf5b59e2a",
+    "size": 922348979,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/base.tar.zst"
   },
+  "base_manifest": {
+    "sha256": "",
+    "size": 0,
+    "url": ""
+  },
+  "base_segments": [],
   "boot": {
-    "sha256": "014a84edb98bd2296d249f2df67684b2265ce94a3acce08313390d5f4f96fc0b",
-    "size": 42119886,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/boot.tar.zst"
+    "sha256": "e942f0278a2a8c40fa649f0e6c20f15a72ea4166d0b2ae0a139675416a720613",
+    "size": 38865956,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-01-31T05:49:42Z",
-    "issued": "2026-12-17T05:49:42Z",
+    "expires": "2027-02-02T04:43:26Z",
+    "issued": "2026-12-19T04:43:26Z",
     "name": "stable"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "iso": {
-    "sha256": "ce8d75ff2c2fc8682708a967cd3eaef5e26908aecbc24604d9734c94c46d4eb3",
-    "size": 1937602560,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/levitateos-x86_64.iso"
+    "sha256": "752e1f2414acae4b2ad511f2abfdff7ac1ab1cb75814acd6bee8b7c0cc499918",
+    "size": 1916067840,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/levitateos-x86_64.iso"
   },
   "keys": [
     {
@@ -33,81 +39,82 @@
     {
       "category": "desktop",
       "name": "parts-desktop",
-      "sha256": "95822c5ad74f504449800eec7df65d30b278f448be63eb6a1691b63e84ac22e5",
-      "size": 544126008,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/parts-desktop.tar.zst"
+      "sha256": "1129c1a46117fbe2551aa8e060a717f2cf65077e908ce4b4eaeae617e9fac440",
+      "size": 544408672,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/parts-desktop.tar.zst"
     },
     {
       "category": "browser",
       "name": "parts-browser",
       "sha256": "cea301e5dc58e1e6d2a8d5bb099d948cea42de01cc59910237490bad8e8a3cab",
       "size": 97954186,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/parts-browser.tar.zst"
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/parts-browser.tar.zst"
     },
     {
       "category": "system",
       "name": "parts-system",
-      "sha256": "24e15844fe178539ff0e1c2714368b13b72a54ca47b21b01b745b3776974e222",
-      "size": 75789156,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/parts-system.tar.zst"
+      "sha256": "1d981231bbd218b6123d648ca00e4646e2d206cc2885753d1dec3db2260ffe6e",
+      "size": 76947994,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/parts-system.tar.zst"
     },
     {
       "category": "fonts",
       "name": "parts-fonts",
       "sha256": "c86451d87376f306d2d7b8817e86d7fe7c7da60fcf510a9917d66b857e191b1f",
       "size": 121267562,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/parts-fonts.tar.zst"
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/parts-fonts.tar.zst"
     },
     {
       "category": "apps",
       "name": "parts-apps",
-      "sha256": "97c5c43cb3b12576781400bc3e25f7c37e0ca65ed4600853b5e167173a0679d9",
-      "size": 14915746,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/parts-apps.tar.zst"
+      "sha256": "1b9a5274b124488dbe19f3f0cb18fbfda7d01fb806442662121efb4fd4d2915f",
+      "size": 14920993,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/parts-apps.tar.zst"
     }
   ],
   "recipes": {
-    "revision": "afb374769b3473f632f3a3af5fc2745a249888de",
-    "sha256": "50427554900e63dc89758e20b1a5b23ab7f3c88aa1ff97bb6f9d1cd806569f93",
-    "size": 136529,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/recipes.tar.zst"
+    "revision": "8c5c70dd76e9cd4bacbb19b4018b24df43113aff",
+    "sha256": "f726e1779cd3973b91d17859cbaed2d6b6cc8eab2fe9d2ccba90f507ec05dd67",
+    "size": 136706,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/recipes.tar.zst"
   },
   "schema": 1,
-  "serial": 3,
+  "serial": 4,
   "source": {
-    "commit": "a2adf1630848cae22da3f4d91960acae9a51a623",
+    "commit": "4587431964b46f24eb3ee4b7462980c7e2a5f156",
     "dirty": false,
     "submodules": {
-      "distro/builder": "747063ed7d6c76e7593f4031383870dfa59a68df",
-      "distro/contract": "ffbbda1e53fcd81e5e600941d8afac615d5b5872",
-      "docs/content": "20765f02419b4b4647e7f409b7502662bad469b7",
-      "docs/website": "4e277a4f69644d3da0c282fc33a7474650599077",
-      "recipes": "afb374769b3473f632f3a3af5fc2745a249888de",
-      "testing/install-tests": "78579007881726146ea0fc385b033ca3ddd27016",
-      "tools/ginux": "3225b3668d5817b66cdf40fadb2ee25910ef4e6f",
-      "tools/gui": "6edccdd79ec3c06c9529656748ce58200ff1e130",
-      "tools/recab": "770e8f1f0a2325eee12732c199390d1fb0fda45f",
+      "distro/builder": "0b865a6400c35bd22928acb7e8d478403591ef06",
+      "distro/contract": "21e207291af7fb143ec18289b72932570125b0b8",
+      "docs/content": "5975b5c36f6f3f40f6d5059f5f3700eefc8e012d",
+      "docs/website": "ba0902e15c5f41666d3cc885d0617d70658dd52c",
+      "recipes": "8c5c70dd76e9cd4bacbb19b4018b24df43113aff",
+      "testing/install-tests": "4f811efc0c338908c20112c829120402ef7f7831",
+      "tools/ginux": "223de6632134e9c58174bed34ad3a462a0eb7351",
+      "tools/gui": "0495d66dde097e8e0e4018a5742d32dfe31a2386",
+      "tools/recab": "bee85e7bb02d7b4e8d845473491827cb4f9bbdd3",
       "tools/recboot": "361c997c50846d4b2654c0cf148312f96ad5f33b",
       "tools/recguest": "4cb636082ec662dfc96d34b7c5613790e42129b5",
-      "tools/recinit": "ef592b1c5063fc7f1ba884dcdc70ff8af1aebc18",
-      "tools/recipe": "212c388a4bef508e47883eb26780e7836564e948",
-      "tools/reciso": "6ef2997811e1868a66038a641c109b59302dba3d",
-      "tools/reclogin": "91d157b7142efa51ffdffed4695fbefb1bbf12da",
-      "tools/recpart": "1b54e9743c298c7eb06a803fbfec0194ad56f67e",
-      "tools/recqemu": "c6e2528fcda0077be86da743a9e9b58db48cbc0e",
-      "tools/recshuttle": "9db07b9ac383c8ddb5c569a49e1f1ff7e5bbe3bf",
-      "tools/recstrap": "c506d604a3694465fb6aa15217fb19fcd8ce72d6",
+      "tools/recinit": "cfb1742f85df10da821425227744029f5f1f05fe",
+      "tools/recipe": "04b5a8ea90d20bb1198e02640e0dc4d7dfd66f05",
+      "tools/reciso": "51acef132a90065bbe32da8286b5dc6eca78ff1a",
+      "tools/reclogin": "44d35bf9a45f498b185676f38effe44d950b96b4",
+      "tools/recmcp": "0a60375a5f00d58efd8cb475a58c2ade63102137",
+      "tools/recpart": "1cafc0926f015278c6e0b1652f436254fb2a9b50",
+      "tools/recqemu": "baaefab222e5aeb4a7d1d0187ad97f550178dfac",
+      "tools/recshuttle": "8f4c14f813bcad492c93e6ad9beeccdfdc8bbbaa",
+      "tools/recstrap": "9b74bc69581bf13669e56ae8a672deb6d71ecb96",
       "tools/recuki": "d3ba20b09a1059f24fe9903eea8ed0c01ba0c039",
-      "tools/recupdate": "e82d4b42aa4f590d396450ef7d50157ca0f75dfb",
-      "tools/recweb": "8b7da59a915da823a6ba8a8ae7bb7aafa54cf27e",
+      "tools/recupdate": "490262720c1a9f0c6a9153e81f9d1817057e7983",
+      "tools/recweb": "394eddeaa3a4015b67d6416afe32281cabcf0bc1",
       "tools/release-key": "65b554fa9dbaeabcc8a03da1a6cb614db92f40ed",
-      "tools/tui": "41c83370956148bd1aab97c88f72e5852d2ecdad"
+      "tools/tui": "1e39b3b4f3173f837e9e13355d5d530a9a4a2317"
     }
   },
   "sources": {
-    "sha256": "68658573b8b3aa5ea50d27343c64fe7505cc3141bc3a3e5edb05bf3a12f5a642",
-    "size": 544500,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-3/SOURCES.txt"
+    "sha256": "dd0b1000f02aa25f14a321bfee90d522e8c79a2ef76b97e96b6d703847be4270",
+    "size": 547413,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-4/SOURCES.txt"
   },
   "verification": {
     "gate": "overridden",
