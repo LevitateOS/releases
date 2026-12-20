@@ -1,24 +1,30 @@
 {
   "base": {
-    "sha256": "284e9aad867649dcd96cb0795f02f0ad27d942d2142e7abb47adbb3d875729c6",
-    "size": 546669633,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-1/base.tar.zst"
+    "sha256": "9941551b1a260279780a7c57ac16fef67c12ff3621ff10fb7e1214a91e818879",
+    "size": 544697880,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/base.tar.zst"
   },
+  "base_manifest": {
+    "sha256": "",
+    "size": 0,
+    "url": ""
+  },
+  "base_segments": [],
   "boot": {
-    "sha256": "d4d7eea1680f41b27878b378d2b91edd6a6f07ffccb593b970c90f535f3dc021",
-    "size": 40833657,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-1/boot.tar.zst"
+    "sha256": "f40adedf778fa134b892ec2664364b253bec86c2b6f124016f0ba60251e29b43",
+    "size": 37930975,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-01-29T11:51:53Z",
-    "issued": "2026-12-15T11:51:53Z",
+    "expires": "2027-02-03T01:47:19Z",
+    "issued": "2026-12-20T01:47:19Z",
     "name": "stable"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "iso": {
-    "sha256": "0ee000d7cdf5289a31f9f28f223561d09d432bc306f6d04991f4e036ac9b1ccc",
-    "size": 1121773568,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-1/emberos-x86_64.iso"
+    "sha256": "f574cfe016ae4bc138436435c5864289236031fe54e2faed928d51834ee9dde4",
+    "size": 1085188096,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/emberos-x86_64.iso"
   },
   "keys": [
     {
@@ -27,64 +33,74 @@
       "role": "release"
     }
   ],
-  "notes": "https://levitateos.org/releases/emberos/1.0",
+  "notes": "https://levitateos.org/releases/emberos/1.1",
   "os": "emberos",
   "parts": [
     {
       "category": "server",
       "name": "parts-server",
-      "sha256": "980b48d8ea6e08b34378d2d73edf6dc6aa8b0704381a67f39d2c11be9542defc",
-      "size": 21594986,
-      "url": "https://github.com/LevitateOS/releases/releases/download/emberos-1/parts-server.tar.zst"
+      "sha256": "d99dfc67f6cff8bebf8f8630074e2c55a6bf0fc7cf629949c685aeee30d41d17",
+      "size": 21781566,
+      "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/parts-server.tar.zst"
     }
   ],
   "recipes": {
-    "revision": "7ad84ac118ec7ffd06154850bad6ffec61a0b065",
-    "sha256": "68da707e6f0ba06be7ddaebfb3362cdb13e534b52877e7b4cfee03f5bb98a688",
-    "size": 54173,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-1/recipes.tar.zst"
+    "revision": "092d571a55fbdc2ce7330ce78f2c25b45e144233",
+    "sha256": "396450172522386fade7fd40b3556d78d80c856beb06aa064a3cda228f6f73b8",
+    "size": 54107,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/recipes.tar.zst"
   },
   "schema": 1,
-  "serial": 1,
+  "serial": 2,
   "source": {
-    "commit": "868dc105fdec9280d5fc7026661bb68be0292532",
+    "commit": "3defbd54b730788c056c828813a112ce0d17323c",
     "dirty": false,
     "submodules": {
-      "distro/builder": "596574ae30edae89f6a421f5fd3427c6e28a841a",
-      "distro/contract": "b96da9df0c92ee771a02d280e6fdd88e13d80c78",
-      "docs/content": "355fb29fb75233a24c34a489971a6d11c25b043f",
-      "docs/website": "30d0fccdf4b327255d46184a38c3512ad9dd104b",
-      "recipes": "7ad84ac118ec7ffd06154850bad6ffec61a0b065",
-      "testing/install-tests": "75f54c577d073b3d210181425dd7d662c18d7e50",
-      "tools/ginux": "f9b1e7d55d1cf8262f9d60ff34c486a07bde4042",
-      "tools/gui": "6edccdd79ec3c06c9529656748ce58200ff1e130",
-      "tools/recab": "2b77765bbd4a5f3e120dbb6aac03df8b6dc18461",
+      "distro/builder": "6e5a7b0abd7675834d36f9f9df3c95da0e7bc8ae",
+      "distro/contract": "467d89646e27661496b4bc34d5050fc5c1028960",
+      "docs/content": "4358a098d2ef4c58ab6d2123287ee0088a2a564b",
+      "docs/website": "d07af983d197c27edb880bde1225e16e19f7a3df",
+      "recipes": "092d571a55fbdc2ce7330ce78f2c25b45e144233",
+      "testing/install-tests": "e2b142610a0bae3b1b09e84fbf7ef980f74821ae",
+      "tools/ginux": "223de6632134e9c58174bed34ad3a462a0eb7351",
+      "tools/gui": "0495d66dde097e8e0e4018a5742d32dfe31a2386",
+      "tools/recab": "bee85e7bb02d7b4e8d845473491827cb4f9bbdd3",
       "tools/recboot": "361c997c50846d4b2654c0cf148312f96ad5f33b",
       "tools/recguest": "4cb636082ec662dfc96d34b7c5613790e42129b5",
-      "tools/recinit": "ef592b1c5063fc7f1ba884dcdc70ff8af1aebc18",
-      "tools/recipe": "21a8d1db67be8380eb53ffe9d4828c90615b0bea",
-      "tools/reciso": "6ef2997811e1868a66038a641c109b59302dba3d",
-      "tools/reclogin": "91d157b7142efa51ffdffed4695fbefb1bbf12da",
-      "tools/recpart": "1b54e9743c298c7eb06a803fbfec0194ad56f67e",
-      "tools/recqemu": "1c8fc332636a129abde98b26be63468f4acc3e27",
-      "tools/recshuttle": "dfe9ef12ea7ba3956738a4e05df6a16630808f4e",
-      "tools/recstrap": "c506d604a3694465fb6aa15217fb19fcd8ce72d6",
+      "tools/recinit": "cfb1742f85df10da821425227744029f5f1f05fe",
+      "tools/recipe": "157db763615aa4e15f4a9356f76c80efd5aed137",
+      "tools/reciso": "51acef132a90065bbe32da8286b5dc6eca78ff1a",
+      "tools/reclogin": "44d35bf9a45f498b185676f38effe44d950b96b4",
+      "tools/recmcp": "0a60375a5f00d58efd8cb475a58c2ade63102137",
+      "tools/recpart": "1cafc0926f015278c6e0b1652f436254fb2a9b50",
+      "tools/recqemu": "baaefab222e5aeb4a7d1d0187ad97f550178dfac",
+      "tools/recshuttle": "8f4c14f813bcad492c93e6ad9beeccdfdc8bbbaa",
+      "tools/recstrap": "9b74bc69581bf13669e56ae8a672deb6d71ecb96",
       "tools/recuki": "d3ba20b09a1059f24fe9903eea8ed0c01ba0c039",
-      "tools/recupdate": "e82d4b42aa4f590d396450ef7d50157ca0f75dfb",
-      "tools/recweb": "8b7da59a915da823a6ba8a8ae7bb7aafa54cf27e",
+      "tools/recupdate": "490262720c1a9f0c6a9153e81f9d1817057e7983",
+      "tools/recweb": "394eddeaa3a4015b67d6416afe32281cabcf0bc1",
       "tools/release-key": "65b554fa9dbaeabcc8a03da1a6cb614db92f40ed",
-      "tools/tui": "1df318fa730dd2d42ce30dc9e54a1d8eb112069e"
+      "tools/tui": "1e39b3b4f3173f837e9e13355d5d530a9a4a2317"
     }
   },
   "sources": {
-    "sha256": "40481bf69dfcbfe1dd882a05679436791693bd9ab195bb22c7742ab5a378226f",
-    "size": 294349,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-1/SOURCES.txt"
+    "sha256": "7e6fb6a323d9220602e07a75a22987ba447e8632cef1ead6cc0761cbe0ba5dc6",
+    "size": 294376,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/SOURCES.txt"
   },
   "verification": {
-    "gate": "overridden",
-    "reason": "Release-level gate was not run; the scenarios recorded in the release notes were run separately on the exact build; remaining gate cells not run.",
-    "report": null
+    "commit": "3defbd54b730788c056c828813a112ce0d17323c",
+    "gate": "pass",
+    "hardware": {
+      "machines": [
+        "intel-laptop",
+        "amd-laptop"
+      ],
+      "reason": "EmberOS 1.1 real-hardware records missing for intel-laptop and amd-laptop; full release-level gate passed in virtual machines only",
+      "records": "missing"
+    },
+    "kind": "full",
+    "report": "20261219T230756Z-3defbd54b730"
   },
-  "version": "1.0"
+  "version": "1.1"
 }
