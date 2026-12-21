@@ -1,8 +1,8 @@
 {
   "base": {
-    "sha256": "9941551b1a260279780a7c57ac16fef67c12ff3621ff10fb7e1214a91e818879",
-    "size": 544697880,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/base.tar.zst"
+    "sha256": "a2bc9522ca713cd3dfa6c65ec01049da774135ed7211da87222c6af7f18549b0",
+    "size": 544824796,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-3/base.tar.zst"
   },
   "base_manifest": {
     "sha256": "",
@@ -11,20 +11,20 @@
   },
   "base_segments": [],
   "boot": {
-    "sha256": "f40adedf778fa134b892ec2664364b253bec86c2b6f124016f0ba60251e29b43",
-    "size": 37930975,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/boot.tar.zst"
+    "sha256": "05f9828ca5f22713ee4b85cccb6ddbf7e653fe16dcc514975305019de5a95d63",
+    "size": 37947179,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-3/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-02-03T01:47:19Z",
-    "issued": "2026-12-20T01:47:19Z",
+    "expires": "2027-02-04T12:14:23Z",
+    "issued": "2026-12-21T12:14:23Z",
     "name": "stable"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "iso": {
-    "sha256": "f574cfe016ae4bc138436435c5864289236031fe54e2faed928d51834ee9dde4",
-    "size": 1085188096,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/emberos-x86_64.iso"
+    "sha256": "ef87067bcaf7a1d6f004e299334ea9f3e9cbadbe17882bbb533806f3c438247e",
+    "size": 1086468096,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-3/emberos-x86_64.iso"
   },
   "keys": [
     {
@@ -33,74 +33,74 @@
       "role": "release"
     }
   ],
-  "notes": "https://levitateos.org/releases/emberos/1.1",
+  "notes": "https://levitateos.org/releases/emberos/1.2",
   "os": "emberos",
   "parts": [
     {
       "category": "server",
       "name": "parts-server",
-      "sha256": "d99dfc67f6cff8bebf8f8630074e2c55a6bf0fc7cf629949c685aeee30d41d17",
-      "size": 21781566,
-      "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/parts-server.tar.zst"
+      "sha256": "e48ea53938ca2f2d314b9bb3f708d8a1054533f98cb98e8da09da9346397aa3e",
+      "size": 35559941,
+      "url": "https://github.com/LevitateOS/releases/releases/download/emberos-3/parts-server.tar.zst"
     }
   ],
   "recipes": {
-    "revision": "092d571a55fbdc2ce7330ce78f2c25b45e144233",
-    "sha256": "396450172522386fade7fd40b3556d78d80c856beb06aa064a3cda228f6f73b8",
-    "size": 54107,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/recipes.tar.zst"
+    "revision": "6da84356ad29c617519a48b144e817dd5d23b0ef",
+    "sha256": "8c5cb5761897ff675b76381826bb8648391c735c113b2381192abf144267fe58",
+    "size": 56236,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-3/recipes.tar.zst"
   },
   "schema": 1,
-  "serial": 2,
+  "serial": 3,
   "source": {
-    "commit": "3defbd54b730788c056c828813a112ce0d17323c",
+    "commit": "c0f734b9508b19a98dd2ac2b316e7c6e66479005",
     "dirty": false,
     "submodules": {
-      "distro/builder": "6e5a7b0abd7675834d36f9f9df3c95da0e7bc8ae",
+      "distro/builder": "bf59954c72fe5ebd778bd222e2003f86245377e8",
       "distro/contract": "467d89646e27661496b4bc34d5050fc5c1028960",
-      "docs/content": "4358a098d2ef4c58ab6d2123287ee0088a2a564b",
-      "docs/website": "d07af983d197c27edb880bde1225e16e19f7a3df",
-      "recipes": "092d571a55fbdc2ce7330ce78f2c25b45e144233",
-      "testing/install-tests": "e2b142610a0bae3b1b09e84fbf7ef980f74821ae",
+      "docs/content": "ccaa2d9fb297e81a74f28e3de92e4e242994d992",
+      "docs/website": "f2efb94c39e071e3205085109b21d4896c1fc6a0",
+      "recipes": "6da84356ad29c617519a48b144e817dd5d23b0ef",
+      "testing/install-tests": "769273d4ed418d274d83716e29f5a649883fc086",
       "tools/ginux": "223de6632134e9c58174bed34ad3a462a0eb7351",
-      "tools/gui": "0495d66dde097e8e0e4018a5742d32dfe31a2386",
+      "tools/gui": "55de0d7015a1a2a3f924ddf03b4269b1ae92d9a3",
       "tools/recab": "bee85e7bb02d7b4e8d845473491827cb4f9bbdd3",
       "tools/recboot": "361c997c50846d4b2654c0cf148312f96ad5f33b",
       "tools/recguest": "4cb636082ec662dfc96d34b7c5613790e42129b5",
-      "tools/recinit": "cfb1742f85df10da821425227744029f5f1f05fe",
+      "tools/recinit": "8f6e8ee068faace8f8fabfb0f119a31bf4e6fbe2",
       "tools/recipe": "157db763615aa4e15f4a9356f76c80efd5aed137",
       "tools/reciso": "51acef132a90065bbe32da8286b5dc6eca78ff1a",
-      "tools/reclogin": "44d35bf9a45f498b185676f38effe44d950b96b4",
-      "tools/recmcp": "0a60375a5f00d58efd8cb475a58c2ade63102137",
+      "tools/reclogin": "f9227b28dfc51e8b01c70b64a19de20a9acd4bf5",
+      "tools/recmcp": "d8c1440bb8b637c0c9320e5c277472f7cb5d7b8c",
       "tools/recpart": "1cafc0926f015278c6e0b1652f436254fb2a9b50",
       "tools/recqemu": "baaefab222e5aeb4a7d1d0187ad97f550178dfac",
-      "tools/recshuttle": "8f4c14f813bcad492c93e6ad9beeccdfdc8bbbaa",
-      "tools/recstrap": "9b74bc69581bf13669e56ae8a672deb6d71ecb96",
+      "tools/recshuttle": "c37bb12f668928d12a5e31929d09728f56922545",
+      "tools/recstrap": "2ec3d6ceb82fa41b3242eb0cd7e97217ead96911",
       "tools/recuki": "d3ba20b09a1059f24fe9903eea8ed0c01ba0c039",
       "tools/recupdate": "490262720c1a9f0c6a9153e81f9d1817057e7983",
       "tools/recweb": "394eddeaa3a4015b67d6416afe32281cabcf0bc1",
       "tools/release-key": "65b554fa9dbaeabcc8a03da1a6cb614db92f40ed",
-      "tools/tui": "1e39b3b4f3173f837e9e13355d5d530a9a4a2317"
+      "tools/tui": "4e93c859172b636153fd40020ba42aea107a0592"
     }
   },
   "sources": {
-    "sha256": "7e6fb6a323d9220602e07a75a22987ba447e8632cef1ead6cc0761cbe0ba5dc6",
-    "size": 294376,
-    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-2/SOURCES.txt"
+    "sha256": "259436eaffd39dff1bafc32de246f669e025760428f3f26b514860e074ace3ae",
+    "size": 294750,
+    "url": "https://github.com/LevitateOS/releases/releases/download/emberos-3/SOURCES.txt"
   },
   "verification": {
-    "commit": "3defbd54b730788c056c828813a112ce0d17323c",
+    "commit": "c0f734b9508b19a98dd2ac2b316e7c6e66479005",
     "gate": "pass",
     "hardware": {
       "machines": [
-        "intel-laptop",
-        "amd-laptop"
+        "intel-server",
+        "amd-server"
       ],
-      "reason": "EmberOS 1.1 real-hardware records missing for intel-laptop and amd-laptop; full release-level gate passed in virtual machines only",
+      "reason": "Real EmberOS server hardware records are missing; the full release-level gate passed in virtual machines only.",
       "records": "missing"
     },
     "kind": "full",
-    "report": "20261219T230756Z-3defbd54b730"
+    "report": "20261221T092554Z-c0f734b9508b"
   },
-  "version": "1.1"
+  "version": "1.2"
 }
