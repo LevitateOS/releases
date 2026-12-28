@@ -26,9 +26,22 @@
         "min_serial": 5,
         "name": "recipe",
         "notes": ""
+      },
+      {
+        "app_version": "0.4.0",
+        "date": "2026-12-28",
+        "files": [
+          {
+            "path": "recupdate.rhai",
+            "text": "const RECIPE_API = 1;\n// recupdate by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 3402159,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recupdate, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/recupdate\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recupdate in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recupdate\", version: \"0.4.0\", description: \"recupdate, a tool of the system\" };\nlet deps = [\"recipe\"];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/tools-2814cf95a42eb8de/tools-recupdate.tar.gz\",\n        sha256: \"2d59ba5718402dfd3c5325f2dc07d1b0b891e4816f2d82e40ca30ec20b793252\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"recupdate\", \"usr/bin/recupdate\", 0o755],\n    [\"THIRD-PARTY-LICENSES.txt\", \"usr/share/licenses/recupdate/THIRD-PARTY-LICENSES.txt\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
+          }
+        ],
+        "min_serial": 5,
+        "name": "recupdate",
+        "notes": ""
       }
     ],
-    "number": 3
+    "number": 4
   },
   "base": {
     "sha256": "54ca907882df62ae13f79488c1750f3ace7ee23e5e76b275d53a589c21388f44",
@@ -47,8 +60,8 @@
     "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-02-11T04:15:46Z",
-    "issued": "2026-12-28T04:15:46Z",
+    "expires": "2027-02-11T05:23:33Z",
+    "issued": "2026-12-28T05:23:33Z",
     "name": "stable"
   },
   "date": "2026-12-25",
