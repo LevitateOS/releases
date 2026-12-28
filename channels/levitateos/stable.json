@@ -2,19 +2,6 @@
   "app_updates": {
     "apps": [
       {
-        "app_version": "0.4.1",
-        "date": "2026-12-26",
-        "files": [
-          {
-            "path": "recipe.rhai",
-            "text": "const RECIPE_API = 1;\n// recipe by itself, between two system releases (`cargo xtask release app-update`, 2026-12-26).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 7485590,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recipe, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/recipe\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recipe in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recipe\", version: \"0.4.1\", description: \"recipe, a tool of the system\" };\nlet deps = [];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/tools-0193c4d5e147f6c7/tools-levitate-recipe.tar.gz\",\n        sha256: \"285251584c0f061f68f0571be4ef551b9aadbe97f6c71be79abba3a680acd1d4\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"recipe\", \"usr/bin/recipe\", 0o755],\n    [\"recipe-ginux-guard\", \"usr/libexec/recipe/recipe-ginux-guard\", 0o755],\n    [\"THIRD-PARTY-LICENSES.txt\", \"usr/share/licenses/recipe/THIRD-PARTY-LICENSES.txt\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
-          }
-        ],
-        "min_serial": 5,
-        "name": "recipe",
-        "notes": ""
-      },
-      {
         "app_version": "2026.12.26.16.00",
         "date": "2026-12-26",
         "files": [
@@ -26,9 +13,22 @@
         "min_serial": 5,
         "name": "recab-gui",
         "notes": "https://github.com/LevitateOS/desktop-apps/commit/a7fd8941e9ade63dae8b5eaca4a03ca8607f706c"
+      },
+      {
+        "app_version": "0.5.0",
+        "date": "2026-12-28",
+        "files": [
+          {
+            "path": "recipe.rhai",
+            "text": "const RECIPE_API = 1;\n// recipe by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 7594479,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recipe, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/recipe\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recipe in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recipe\", version: \"0.5.0\", description: \"recipe, a tool of the system\" };\nlet deps = [];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/tools-b00e1f65885d7b58/tools-levitate-recipe.tar.gz\",\n        sha256: \"630a8d6d0a93c37ef2c6f2b0fe7b0b82d21bad620114f90b08cd4430b861937a\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"recipe\", \"usr/bin/recipe\", 0o755],\n    [\"recipe-ginux-guard\", \"usr/libexec/recipe/recipe-ginux-guard\", 0o755],\n    [\"THIRD-PARTY-LICENSES.txt\", \"usr/share/licenses/recipe/THIRD-PARTY-LICENSES.txt\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
+          }
+        ],
+        "min_serial": 5,
+        "name": "recipe",
+        "notes": ""
       }
     ],
-    "number": 2
+    "number": 3
   },
   "base": {
     "sha256": "54ca907882df62ae13f79488c1750f3ace7ee23e5e76b275d53a589c21388f44",
@@ -47,8 +47,8 @@
     "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-02-09T20:32:57Z",
-    "issued": "2026-12-26T20:32:57Z",
+    "expires": "2027-02-11T04:15:46Z",
+    "issued": "2026-12-28T04:15:46Z",
     "name": "stable"
   },
   "date": "2026-12-25",
