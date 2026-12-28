@@ -2,19 +2,6 @@
   "app_updates": {
     "apps": [
       {
-        "app_version": "2026.12.26.16.00",
-        "date": "2026-12-26",
-        "files": [
-          {
-            "path": "recab-gui.rhai",
-            "text": "const RECIPE_API = 1;\n// recab-gui by itself, between two system releases (`cargo xtask release app-update`, 2026-12-26).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 2347539,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recab-gui, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/desktop-apps\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recab-gui in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recab-gui\", version: \"2026.12.26.16.00\", description: \"recab-gui, a tool of the system\" };\nlet deps = [];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d56f0b4d01d21439/desktop-apps-levitate.tar.gz\",\n        sha256: \"ce35a0e6dc4de1d0e3684118fbb926345ee62947beedf54ba7b8b9c3b8169a40\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"usr/bin/recab-gui\", \"usr/bin/recab-gui\", 0o755],\n    [\"usr/share/polkit-1/actions/org.levitateos.recab.policy\", \"usr/share/polkit-1/actions/org.levitateos.recab.policy\", 0o644],\n    [\"usr/share/licenses/desktop-apps/LICENSE-MIT\", \"usr/share/licenses/recab-gui/LICENSE-MIT\", 0o644],\n    [\"usr/share/licenses/desktop-apps/LICENSE-APACHE\", \"usr/share/licenses/recab-gui/LICENSE-APACHE\", 0o644],\n    [\"usr/share/licenses/desktop-apps/NOTICE\", \"usr/share/licenses/recab-gui/NOTICE\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
-          }
-        ],
-        "min_serial": 5,
-        "name": "recab-gui",
-        "notes": "https://github.com/LevitateOS/desktop-apps/commit/a7fd8941e9ade63dae8b5eaca4a03ca8607f706c"
-      },
-      {
         "app_version": "0.5.0",
         "date": "2026-12-28",
         "files": [
@@ -39,6 +26,19 @@
         "min_serial": 5,
         "name": "recupdate",
         "notes": ""
+      },
+      {
+        "app_version": "2026.12.28.10.57",
+        "date": "2026-12-28",
+        "files": [
+          {
+            "path": "recab-gui.rhai",
+            "text": "const RECIPE_API = 1;\n// recab-gui by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 2577881,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recab-gui, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/desktop-apps\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recab-gui in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recab-gui\", version: \"2026.12.28.10.57\", description: \"recab-gui, a tool of the system\" };\nlet deps = [];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-5e3aae940d47492f/desktop-apps-levitate.tar.gz\",\n        sha256: \"39e98238936ce8c6aae64d2dab7e9973a5f19683ab8f472b648ab6a28fcd9a9b\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"usr/bin/recab-gui\", \"usr/bin/recab-gui\", 0o755],\n    [\"usr/share/polkit-1/actions/org.levitateos.recab.policy\", \"usr/share/polkit-1/actions/org.levitateos.recab.policy\", 0o644],\n    [\"usr/share/licenses/desktop-apps/LICENSE-MIT\", \"usr/share/licenses/recab-gui/LICENSE-MIT\", 0o644],\n    [\"usr/share/licenses/desktop-apps/LICENSE-APACHE\", \"usr/share/licenses/recab-gui/LICENSE-APACHE\", 0o644],\n    [\"usr/share/licenses/desktop-apps/NOTICE\", \"usr/share/licenses/recab-gui/NOTICE\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
+          }
+        ],
+        "min_serial": 5,
+        "name": "recab-gui",
+        "notes": ""
       }
     ],
     "more": [
@@ -57,7 +57,7 @@
         "version": "2026.12.28"
       }
     ],
-    "number": 5
+    "number": 6
   },
   "base": {
     "sha256": "54ca907882df62ae13f79488c1750f3ace7ee23e5e76b275d53a589c21388f44",
@@ -76,8 +76,8 @@
     "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-02-11T05:28:40Z",
-    "issued": "2026-12-28T05:28:40Z",
+    "expires": "2027-02-11T18:04:08Z",
+    "issued": "2026-12-28T18:04:08Z",
     "name": "stable"
   },
   "date": "2026-12-25",
