@@ -41,7 +41,23 @@
         "notes": ""
       }
     ],
-    "number": 4
+    "more": [
+      {
+        "app_version": "2026.12.28.02.29",
+        "date": "2026-12-28",
+        "files": [
+          {
+            "path": "rec-apps.rhai",
+            "text": "// rec-apps by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst RECIPE_API = 1;\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 8388608,\n    timeout_secs: 1800,\n};\n\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\", \"musl\"],\n    systems: [\"levitateos\", \"acornos\"],\n    details: \"Recipe, the software catalog and installer, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built from LevitateOS's desktop-apps source for each OS's own Qt.\",\n    homepage: \"https://github.com/LevitateOS/desktop-apps\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.\",\n        install: \"Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, whose programs and policies come from the base; only their launchers and icons come from the installer), and writes them into the system root with a receipt.\",\n    },\n    keeps: [],\n};\n\nconst PACKAGE = #{ name: \"rec-apps\", version: \"2026.12.28\", description: \"Recipe and Recdirstat, LevitateOS's desktop apps\" };\n\nlet deps = [\"desktop-libs\", \"backup\"];\n\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d3af60b93cc28131/desktop-apps-levitate.tar.gz\",\n        sha256: \"8c7d897da886e18442516a5df41dc7529242bd2888f34d5d5603672eed562337\",\n        strip: false,\n        libc: \"glibc\",\n    },\n    musl: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d8697d6c33db8627/desktop-apps-acorn.tar.gz\",\n        sha256: \"f319d3323951c760d06fae57ab9b2c29057433b5fd071789fbfa5af14e1ab130\",\n        strip: false,\n        libc: \"musl\",\n    },\n};\n\nconst FILES = [\n    [\"glibc/usr/bin/recipe-gui\",                                    \"usr/bin/recipe-gui\", 0o755],\n    [\"glibc/usr/bin/disk-gui\",                                      \"usr/bin/disk-gui\", 0o755],\n    [\"glibc/usr/share/applications/org.levitateos.recipe.desktop\",  \"usr/share/applications/org.levitateos.recipe.desktop\", 0o644],\n    [\"glibc/usr/share/applications/org.levitateos.disk.desktop\",    \"usr/share/applications/org.levitateos.disk.desktop\", 0o644],\n    [\"glibc/usr/share/polkit-1/actions/org.levitateos.recipe.policy\", \"usr/share/polkit-1/actions/org.levitateos.recipe.policy\", 0o644],\n    [\"glibc/usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", \"usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", 0o644],\n    [\"glibc/usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\",   \"usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\", 0o644],\n    [\"glibc/usr/share/licenses/desktop-apps/LICENSE-MIT\",           \"usr/share/licenses/desktop-apps/LICENSE-MIT\", 0o644],\n    [\"glibc/usr/share/licenses/desktop-apps/LICENSE-APACHE\",        \"usr/share/licenses/desktop-apps/LICENSE-APACHE\", 0o644],\n    [\"glibc/usr/share/licenses/desktop-apps/NOTICE\",                \"usr/share/licenses/desktop-apps/NOTICE\", 0o644],\n    [\"musl/usr/bin/recipe-gui\",                                     \"usr/bin/recipe-gui\", 0o755],\n    [\"musl/usr/bin/disk-gui\",                                       \"usr/bin/disk-gui\", 0o755],\n    [\"musl/usr/share/applications/org.levitateos.recipe.desktop\",   \"usr/share/applications/org.levitateos.recipe.desktop\", 0o644],\n    [\"musl/usr/share/applications/org.levitateos.disk.desktop\",     \"usr/share/applications/org.levitateos.disk.desktop\", 0o644],\n    [\"musl/usr/share/polkit-1/actions/org.levitateos.recipe.policy\", \"usr/share/polkit-1/actions/org.levitateos.recipe.policy\", 0o644],\n    [\"musl/usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", \"usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", 0o644],\n    [\"musl/usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\",   \"usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\", 0o644],\n    [\"musl/usr/share/licenses/desktop-apps/LICENSE-MIT\",            \"usr/share/licenses/desktop-apps/LICENSE-MIT\", 0o644],\n    [\"musl/usr/share/licenses/desktop-apps/LICENSE-APACHE\",         \"usr/share/licenses/desktop-apps/LICENSE-APACHE\", 0o644],\n    [\"musl/usr/share/licenses/desktop-apps/NOTICE\",                 \"usr/share/licenses/desktop-apps/NOTICE\", 0o644],\n];\n"
+          }
+        ],
+        "min_serial": 5,
+        "name": "rec-apps",
+        "notes": "",
+        "version": "2026.12.28"
+      }
+    ],
+    "number": 5
   },
   "base": {
     "sha256": "54ca907882df62ae13f79488c1750f3ace7ee23e5e76b275d53a589c21388f44",
@@ -60,8 +76,8 @@
     "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-02-11T05:23:33Z",
-    "issued": "2026-12-28T05:23:33Z",
+    "expires": "2027-02-11T05:28:40Z",
+    "issued": "2026-12-28T05:28:40Z",
     "name": "stable"
   },
   "date": "2026-12-25",
