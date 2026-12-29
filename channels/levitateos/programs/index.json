@@ -1,0 +1,19 @@
+{
+  "commit": "3ef101844df10f30d8605f38a8aaaaf7ce6c78ca",
+  "expires": "2027-02-12T22:09:45Z",
+  "issued": "2026-12-29T22:09:45Z",
+  "kind": "programs",
+  "number": 1,
+  "os": "levitateos",
+  "recipes": [],
+  "schema_version": 1,
+  "serial": 6,
+  "source": {
+    "about": "Updates of the programs of LevitateOS",
+    "address": "https://github.com/LevitateOS/releases",
+    "keeper": "LevitateOS",
+    "name": "system",
+    "title": "LevitateOS",
+    "uses": []
+  }
+}

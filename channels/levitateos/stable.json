@@ -1,103 +1,24 @@
 {
-  "app_updates": {
-    "apps": [
-      {
-        "app_version": "0.4.0",
-        "date": "2026-12-28",
-        "files": [
-          {
-            "path": "recupdate.rhai",
-            "text": "const RECIPE_API = 1;\n// recupdate by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 3402159,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recupdate, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/recupdate\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recupdate in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recupdate\", version: \"0.4.0\", description: \"recupdate, a tool of the system\" };\nlet deps = [\"recipe\"];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/tools-2814cf95a42eb8de/tools-recupdate.tar.gz\",\n        sha256: \"2d59ba5718402dfd3c5325f2dc07d1b0b891e4816f2d82e40ca30ec20b793252\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"recupdate\", \"usr/bin/recupdate\", 0o755],\n    [\"THIRD-PARTY-LICENSES.txt\", \"usr/share/licenses/recupdate/THIRD-PARTY-LICENSES.txt\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
-          }
-        ],
-        "min_serial": 5,
-        "name": "recupdate",
-        "notes": ""
-      },
-      {
-        "app_version": "2026.12.28.10.57",
-        "date": "2026-12-28",
-        "files": [
-          {
-            "path": "recab-gui.rhai",
-            "text": "const RECIPE_API = 1;\n// recab-gui by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 2577881,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recab-gui, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/desktop-apps\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recab-gui in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recab-gui\", version: \"2026.12.28.10.57\", description: \"recab-gui, a tool of the system\" };\nlet deps = [];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-5e3aae940d47492f/desktop-apps-levitate.tar.gz\",\n        sha256: \"39e98238936ce8c6aae64d2dab7e9973a5f19683ab8f472b648ab6a28fcd9a9b\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"usr/bin/recab-gui\", \"usr/bin/recab-gui\", 0o755],\n    [\"usr/share/polkit-1/actions/org.levitateos.recab.policy\", \"usr/share/polkit-1/actions/org.levitateos.recab.policy\", 0o644],\n    [\"usr/share/licenses/desktop-apps/LICENSE-MIT\", \"usr/share/licenses/recab-gui/LICENSE-MIT\", 0o644],\n    [\"usr/share/licenses/desktop-apps/LICENSE-APACHE\", \"usr/share/licenses/recab-gui/LICENSE-APACHE\", 0o644],\n    [\"usr/share/licenses/desktop-apps/NOTICE\", \"usr/share/licenses/recab-gui/NOTICE\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
-          }
-        ],
-        "min_serial": 5,
-        "name": "recab-gui",
-        "notes": ""
-      },
-      {
-        "app_version": "0.4.2",
-        "date": "2026-12-28",
-        "files": [
-          {
-            "path": "recab.rhai",
-            "text": "const RECIPE_API = 1;\n// recab by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 3158277,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recab, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/recab\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recab in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recab\", version: \"0.4.2\", description: \"recab, a tool of the system\" };\nlet deps = [];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/tools-2937dc64bacb8667/tools-recab.tar.gz\",\n        sha256: \"0329b3d15a21995b3b71fade3f7e16b7aef981d8d3a9408f20ae4fc42efcf1f3\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"recab\", \"usr/bin/recab\", 0o755],\n    [\"THIRD-PARTY-LICENSES.txt\", \"usr/share/licenses/recab/THIRD-PARTY-LICENSES.txt\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
-          }
-        ],
-        "min_serial": 5,
-        "name": "recab",
-        "notes": ""
-      },
-      {
-        "app_version": "0.5.1",
-        "date": "2026-12-28",
-        "files": [
-          {
-            "path": "recipe.rhai",
-            "text": "const RECIPE_API = 1;\n// recipe by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 7604955,\n    timeout_secs: 1800,\n};\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\"],\n    systems: [\"levitateos\"],\n    details: \"recipe, a tool of the system itself, newer than the one this release came with.\",\n    homepage: \"https://github.com/LevitateOS/recipe\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the archive the signed update names and checks its SHA-256.\",\n        build: \"Unpacks it.\",\n        install: \"Replaces the programs of recipe in the system.\",\n    },\n    keeps: [],\n};\nconst PACKAGE = #{ name: \"recipe\", version: \"0.5.1\", description: \"recipe, a tool of the system\" };\nlet deps = [];\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/tools-b32aa60bf157e84e/tools-levitate-recipe.tar.gz\",\n        sha256: \"ada655f00358605d2a311a907f9d4bf9aa2872b49b1efeb9bc30f9a1d13bc9eb\",\n        strip: false,\n        libc: \"glibc\",\n    },\n};\nconst PLACED = [\n    [\"recipe\", \"usr/bin/recipe\", 0o755],\n    [\"recipe-ginux-guard\", \"usr/libexec/recipe/recipe-ginux-guard\", 0o755],\n    [\"THIRD-PARTY-LICENSES.txt\", \"usr/share/licenses/recipe/THIRD-PARTY-LICENSES.txt\", 0o644],\n];\nfn build(src, out) {\n    for file in PLACED {\n        let from = join_path(src.glibc, file[0]);\n        if !is_file(from) { throw \"the archive lacks \" + file[0]; }\n        let dest = join_path(out, file[1]);\n        mkdir(dirname(dest));\n        copy_file(from, dest);\n        target_mode(out, file[1], file[2]);\n    }\n}\n"
-          }
-        ],
-        "min_serial": 5,
-        "name": "recipe",
-        "notes": ""
-      }
-    ],
-    "more": [
-      {
-        "app_version": "2026.12.28.02.29",
-        "date": "2026-12-28",
-        "files": [
-          {
-            "path": "rec-apps.rhai",
-            "text": "// rec-apps by itself, between two system releases (`cargo xtask release app-update`, 2026-12-28).\nconst RECIPE_API = 1;\nconst NEEDS = #{\n    outputs: #{ system: \"directory\" },\n    network: [\"github.com:443\", \"release-assets.githubusercontent.com:443\", \"objects.githubusercontent.com:443\"],\n    network_max_bytes: 8388608,\n    timeout_secs: 1800,\n};\n\nconst ABOUT = #{\n    kind: \"system\",\n    category: \"utilities\",\n    libc: [\"glibc\", \"musl\"],\n    systems: [\"levitateos\", \"acornos\"],\n    details: \"Recipe, the software catalog and installer, and Recdirstat, which shows where the space on the disk goes and how alike the two systems are. Built from LevitateOS's desktop-apps source for each OS's own Qt.\",\n    homepage: \"https://github.com/LevitateOS/desktop-apps\",\n    license: \"MIT OR Apache-2.0\",\n    steps: #{\n        download: \"Downloads the pinned prebuilt archive for this system's C library and checks its SHA-256.\",\n        install: \"Unpacks it, keeps the two apps' programs, menu entries and icons, Recipe's polkit action, and the apps' licence and Qt notice (not the Recab app or the Updater, whose programs and policies come from the base; only their launchers and icons come from the installer), and writes them into the system root with a receipt.\",\n    },\n    keeps: [],\n};\n\nconst PACKAGE = #{ name: \"rec-apps\", version: \"2026.12.28\", description: \"Recipe and Recdirstat, LevitateOS's desktop apps\" };\n\nlet deps = [\"desktop-libs\", \"backup\"];\n\nconst SOURCES = #{\n    glibc: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d3af60b93cc28131/desktop-apps-levitate.tar.gz\",\n        sha256: \"8c7d897da886e18442516a5df41dc7529242bd2888f34d5d5603672eed562337\",\n        strip: false,\n        libc: \"glibc\",\n    },\n    musl: #{\n        url: \"https://github.com/LevitateOS/prebuilt/releases/download/desktop-apps-d8697d6c33db8627/desktop-apps-acorn.tar.gz\",\n        sha256: \"f319d3323951c760d06fae57ab9b2c29057433b5fd071789fbfa5af14e1ab130\",\n        strip: false,\n        libc: \"musl\",\n    },\n};\n\nconst FILES = [\n    [\"glibc/usr/bin/recipe-gui\",                                    \"usr/bin/recipe-gui\", 0o755],\n    [\"glibc/usr/bin/disk-gui\",                                      \"usr/bin/disk-gui\", 0o755],\n    [\"glibc/usr/share/applications/org.levitateos.recipe.desktop\",  \"usr/share/applications/org.levitateos.recipe.desktop\", 0o644],\n    [\"glibc/usr/share/applications/org.levitateos.disk.desktop\",    \"usr/share/applications/org.levitateos.disk.desktop\", 0o644],\n    [\"glibc/usr/share/polkit-1/actions/org.levitateos.recipe.policy\", \"usr/share/polkit-1/actions/org.levitateos.recipe.policy\", 0o644],\n    [\"glibc/usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", \"usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", 0o644],\n    [\"glibc/usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\",   \"usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\", 0o644],\n    [\"glibc/usr/share/licenses/desktop-apps/LICENSE-MIT\",           \"usr/share/licenses/desktop-apps/LICENSE-MIT\", 0o644],\n    [\"glibc/usr/share/licenses/desktop-apps/LICENSE-APACHE\",        \"usr/share/licenses/desktop-apps/LICENSE-APACHE\", 0o644],\n    [\"glibc/usr/share/licenses/desktop-apps/NOTICE\",                \"usr/share/licenses/desktop-apps/NOTICE\", 0o644],\n    [\"musl/usr/bin/recipe-gui\",                                     \"usr/bin/recipe-gui\", 0o755],\n    [\"musl/usr/bin/disk-gui\",                                       \"usr/bin/disk-gui\", 0o755],\n    [\"musl/usr/share/applications/org.levitateos.recipe.desktop\",   \"usr/share/applications/org.levitateos.recipe.desktop\", 0o644],\n    [\"musl/usr/share/applications/org.levitateos.disk.desktop\",     \"usr/share/applications/org.levitateos.disk.desktop\", 0o644],\n    [\"musl/usr/share/polkit-1/actions/org.levitateos.recipe.policy\", \"usr/share/polkit-1/actions/org.levitateos.recipe.policy\", 0o644],\n    [\"musl/usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", \"usr/share/icons/hicolor/scalable/apps/org.levitateos.recipe.svg\", 0o644],\n    [\"musl/usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\",   \"usr/share/icons/hicolor/scalable/apps/org.levitateos.disk.svg\", 0o644],\n    [\"musl/usr/share/licenses/desktop-apps/LICENSE-MIT\",            \"usr/share/licenses/desktop-apps/LICENSE-MIT\", 0o644],\n    [\"musl/usr/share/licenses/desktop-apps/LICENSE-APACHE\",         \"usr/share/licenses/desktop-apps/LICENSE-APACHE\", 0o644],\n    [\"musl/usr/share/licenses/desktop-apps/NOTICE\",                 \"usr/share/licenses/desktop-apps/NOTICE\", 0o644],\n];\n"
-          }
-        ],
-        "min_serial": 5,
-        "name": "rec-apps",
-        "notes": "",
-        "version": "2026.12.28"
-      }
-    ],
-    "number": 8
-  },
   "base": {
-    "sha256": "54ca907882df62ae13f79488c1750f3ace7ee23e5e76b275d53a589c21388f44",
-    "size": 925589227,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/base.tar.zst"
+    "sha256": "e591382f24ded4f31f74b15ab0a1897d16f07cfa06357ed9e3aad0c9858d84a0",
+    "size": 926055174,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/base.tar.zst"
   },
-  "base_manifest": {
-    "sha256": "",
-    "size": 0,
-    "url": ""
-  },
-  "base_segments": [],
   "boot": {
-    "sha256": "f4432b8474053707162b5d9d3c2c5b0b7abebb01ff327a30031b40a631e438ad",
-    "size": 36981721,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/boot.tar.zst"
+    "sha256": "b35b426ba7bac3488570139541f9a477809697c4413a5262eaa4586d0e837e67",
+    "size": 37001768,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-02-11T18:04:08Z",
-    "issued": "2026-12-28T18:04:08Z",
+    "expires": "2027-02-12T22:09:44Z",
+    "issued": "2026-12-29T22:09:44Z",
     "name": "stable"
   },
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "iso": {
-    "sha256": "bb6a3cbc888b6c1f89455a2b37f87201908ca8fa147bfe415f71b6701db67c32",
-    "size": 1901455360,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/levitateos-1.3-x86_64.iso"
+    "sha256": "9ff9fce6d02e74d0d8f20231cc42baafc64a3ba289caaab481f75e0588b2ab98",
+    "size": 1938493440,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/levitateos-1.4-x86_64.iso"
   },
   "keys": [
     {
@@ -106,103 +27,106 @@
       "role": "release"
     }
   ],
-  "notes": "https://levitateos.org/releases/levitateos/1.3",
+  "notes": "https://levitateos.org/releases/levitateos/1.4",
   "os": "levitateos",
   "parts": [
     {
       "category": "desktop",
       "name": "parts-desktop",
-      "sha256": "aa92ed44759bd384cb9499d02d4199903c6039a0017971ce6fff03077171583a",
-      "size": 544024820,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/parts-desktop.tar.zst"
+      "sha256": "f938c55bb92fda04dea503f6eaf091c81aa0a37a2597e947cf6e51ee9aec5675",
+      "size": 546229250,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-desktop.tar.zst"
     },
     {
       "category": "browser",
       "name": "parts-browser",
       "sha256": "3040667433a68b94d32e6ebaf6f12aae88035dd61d4b35f0b06ff77ec10bf7f3",
       "size": 98015041,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/parts-browser.tar.zst"
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-browser.tar.zst"
     },
     {
       "category": "system",
       "name": "parts-system",
-      "sha256": "cf524f660e091e53a12b9e2ae3d35e864dab8a3fa8022c3171a7060f7abe2fd5",
-      "size": 78009669,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/parts-system.tar.zst"
+      "sha256": "937fa96c80bdd514d741fa5609cb5e1117e7d17e2a1b55b9246a0f8d7c69c8df",
+      "size": 78418980,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-system.tar.zst"
     },
     {
       "category": "fonts",
       "name": "parts-fonts",
       "sha256": "0706cf4adb5fde7ece21e9d52c9e592c6b1826b62108744329f32ded4396e007",
       "size": 121266769,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/parts-fonts.tar.zst"
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-fonts.tar.zst"
     },
     {
       "category": "apps",
       "name": "parts-apps",
-      "sha256": "6732af7332dd994ae576f9e677d9f286c2a5cb66af5312f49df2796f2755672b",
-      "size": 15059656,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/parts-apps.tar.zst"
+      "sha256": "a737912e74650cf5a215edbbf1cbbe63bebde651f32a12ece4f930c83f29d415",
+      "size": 15375647,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-apps.tar.zst"
     }
   ],
   "recipes": {
-    "revision": "4cff10ad9a12debcf5f900e44d5bd2fde37459e7",
-    "sha256": "99444bba9856c8c65ec18e055958ce479827f437ace7fa09978aaa0daf72b6a7",
-    "size": 139411,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/recipes.tar.zst"
+    "revision": "8e5e7008969159dcd3f49ea1ca5d91c7bbb6eb32",
+    "sha256": "4e36b4f0220f45db531c8677aa5450d4c78bc78dfa05de9207c6c42af63eada0",
+    "size": 151928,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/recipes.tar.zst"
   },
   "schema": 1,
-  "serial": 5,
+  "serial": 6,
   "source": {
-    "commit": "2b39a3d9320e609c9191cdbcf171310c4359cfdf",
+    "commit": "9f3fe7c5c5688c8869474baded1035583a2b8527",
     "dirty": false,
     "submodules": {
-      "distro/builder": "741ea4b39680b13b1acca4b1c693e734a29761bc",
-      "distro/contract": "ef9b5edd4087bd8cababf0c2fa43f0151a41b772",
-      "docs/content": "db31de2ab4c6019f30feefc6c07c381c53e61fbd",
-      "docs/website": "29f205c4de8ed24d9fa0ce2d1308a252b93051a8",
-      "recipes": "4cff10ad9a12debcf5f900e44d5bd2fde37459e7",
-      "testing/install-tests": "34f3bedd2c8ac67ef487dfef16dc215b7b3e3df8",
-      "tools/ginux": "f6a1e5976f8db4b05e27e08258d8e28f0968a684",
-      "tools/gui": "77a82c6712648322b8f35d8c0c13ba007e03d0d3",
-      "tools/recab": "92040e10333a8966bdfd9274f7738a6e681a9fa3",
-      "tools/recagent": "ed1f07bbc29929cce632bed3cbc9482ebd978159",
-      "tools/recboot": "c0d70ec2dea31ee60425fc5ec9c8ed492140dcd2",
-      "tools/recguest": "4cb636082ec662dfc96d34b7c5613790e42129b5",
-      "tools/recinit": "e5dd47992547671df84b711a74e584fb9fba4b45",
-      "tools/recipe": "dc9314df1bcaa424af9f9521a4e671f2855abd33",
-      "tools/reciso": "72406f68095fe5fd6d34b4c3aaf6a2227275e455",
-      "tools/reclogin": "09f1a7ce5cfe34610cceb99e7421aaf467c72109",
-      "tools/recmcp": "3176b080e82b4503170c0113963533d1818961c3",
-      "tools/recpart": "1cafc0926f015278c6e0b1652f436254fb2a9b50",
-      "tools/recqemu": "baaefab222e5aeb4a7d1d0187ad97f550178dfac",
-      "tools/recshuttle": "c37bb12f668928d12a5e31929d09728f56922545",
-      "tools/recstrap": "c201fd50090b6b56edf2ec0b97201f63e8c05515",
-      "tools/recuki": "d3ba20b09a1059f24fe9903eea8ed0c01ba0c039",
-      "tools/recupdate": "f59c396cd32fb8f93a9a1eea64f509e9fa3dfe67",
-      "tools/recweb": "66b919e4c1cd74888680238aa0974457d5900e3e",
-      "tools/release-key": "65b554fa9dbaeabcc8a03da1a6cb614db92f40ed",
-      "tools/tui": "fb9dfb7ac0484c9bb8f7db604b80a4fde93259ca"
+      "blood": "3663a5444e22ef05b9a5aa6592c10464181d4b45",
+      "distro/builder": "48bcab6b0fdade2890d0be5c8fcceb5f0ccfe487",
+      "distro/contract": "b7c675d3eae6c73316cf1f336f3ee188707bcdc1",
+      "docs/content": "b88aa97def1068cf73a0ee2163ada1d93d5e6a8d",
+      "docs/website": "aa12cf80eec8e35509f80e0b8578d2a643c1119e",
+      "recipes": "8e5e7008969159dcd3f49ea1ca5d91c7bbb6eb32",
+      "testing/install-tests": "805376350ecd6967e04c44d8f2ef177c69f7270e",
+      "tools/ginux": "6e30c24201f101ee103e2bef5269aef4b8efda65",
+      "tools/gui": "22d2fe62a99521db39c27c9295bf64a699844d02",
+      "tools/recab": "74152a8c91172c41e402ae1159f83f58c0fc6e6c",
+      "tools/recagent": "a554d2040195a61976afadddcb0ae36a244e76b7",
+      "tools/recboot": "cf427e958aadefee0a1b750accdaa98d93121893",
+      "tools/recfirewall": "ea887c1532771c0fae1e16bcb413a8cae4bc5515",
+      "tools/recguest": "7c1f03bd228623f6be8f61dfd2248ebd370f3004",
+      "tools/recinit": "1a7acea7eb27236ad78bc7cc0af1079bb439b234",
+      "tools/recipe": "10ec64a01697cffd54c44138e98fb332fb0eca95",
+      "tools/reciso": "9f30ff2c8815194f81849a412683b71b8b1f3833",
+      "tools/reclogin": "dc281f8257465bbedf6914c9056521e41717d3b7",
+      "tools/recmcp": "a2996b7ef89dc91ed1754cd9c1c298522b3d327b",
+      "tools/recpart": "a32ba6cae719208f76203f1b6be1d052c4bfdd39",
+      "tools/recqemu": "46890ad90020c0c95ff0e23d9a34fd3f0e2fa782",
+      "tools/recsecret": "702bff54c39f350cd02f94cfae4daff0a906fae2",
+      "tools/recshuttle": "e45d008d7e6efed948c1d29a2d298d8a09f8a088",
+      "tools/recstrap": "5e9adf8f893ea690a0b613664e3267483b6ecba4",
+      "tools/recuki": "df8a5a4945dc24dde60dec3f2c00f28dfcd1001a",
+      "tools/recupdate": "edb51ddcbc3d72b5c3158c29d514a1536b8c0906",
+      "tools/recweb": "fe23775a49048a42a6aa954bb9633346ddf4b567",
+      "tools/release-key": "010030bfdb24297f1793a86d36ac039a18258d43",
+      "tools/tui": "3a555a4cbf0723b869f63f002cc73af787601d6a"
     }
   },
   "sources": {
-    "sha256": "1de26439e6bc461cc1588c8c1b79e060021bcf496a59330839230548a48bd7c1",
-    "size": 545710,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-5/SOURCES.txt"
+    "sha256": "798f2fe3c3c5a0adf1fe61ac19a97eba24391937df57fec69b0f0196d4dc2dde",
+    "size": 528451,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/SOURCES.txt"
   },
   "verification": {
-    "commit": "2b39a3d9320e609c9191cdbcf171310c4359cfdf",
+    "commit": "9f3fe7c5c5688c8869474baded1035583a2b8527",
     "gate": "pass",
     "hardware": {
       "machines": [
         "intel-laptop",
         "amd-laptop"
       ],
-      "reason": "tested in virtual machines only; no real-hardware records for 1.3",
+      "reason": "The real-hardware checklist records are missing. The release passed the short release list in virtual machines: install, start, login, desktop, and the update from 1.3 with two roots and with one.",
       "records": "missing"
     },
     "kind": "full",
-    "report": "20261225T181458Z-2b39a3d9320e"
+    "report": "20261229T213421Z-9f3fe7c5c568"
   },
-  "version": "1.3"
+  "version": "1.4"
 }
