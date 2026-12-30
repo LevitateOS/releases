@@ -1,0 +1,132 @@
+{
+  "base": {
+    "sha256": "da9b62ce72370ecaaf9557222ee08b3b8f4c08fd2bdaf6d6dbd3be375ca379f8",
+    "size": 919322531,
+    "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/base.tar.zst"
+  },
+  "boot": {
+    "sha256": "e76b5c3239402d0d2d107f2c9d398bcebedc6df22fad97c83fda98b40f734b6f",
+    "size": 36916862,
+    "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/boot.tar.zst"
+  },
+  "channel": {
+    "expires": "2027-02-13T17:58:50Z",
+    "issued": "2026-12-30T17:58:50Z",
+    "name": "stable"
+  },
+  "date": "2026-12-30",
+  "iso": {
+    "sha256": "3c9435d212479b5edf94974a399f5be40f9e2a2724aaf65b4f91167dea3945b6",
+    "size": 1928957952,
+    "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/bloodloss-1.4-x86_64.iso"
+  },
+  "keys": [
+    {
+      "key": "9G114LTUFWh3s/hKJGfg2HPtkQcemxX+baWHA/C0ScE=",
+      "name": "2026-11",
+      "role": "release"
+    }
+  ],
+  "notes": "https://levitateos.org/releases/bloodloss/1.4",
+  "os": "bloodloss",
+  "parts": [
+    {
+      "category": "desktop",
+      "name": "parts-desktop",
+      "sha256": "8ef7577d6dc2673c7356b5cbb8c46f343f6b4bbf061a9b68dd51d78310565e3c",
+      "size": 534136784,
+      "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/parts-desktop.tar.zst"
+    },
+    {
+      "category": "browser",
+      "name": "parts-browser",
+      "sha256": "3040667433a68b94d32e6ebaf6f12aae88035dd61d4b35f0b06ff77ec10bf7f3",
+      "size": 98015041,
+      "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/parts-browser.tar.zst"
+    },
+    {
+      "category": "system",
+      "name": "parts-system",
+      "sha256": "448e2816d5d0dd775fdc322acd51a7e877b9d4d4874c2445a125df6617c2cf25",
+      "size": 76038856,
+      "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/parts-system.tar.zst"
+    },
+    {
+      "category": "fonts",
+      "name": "parts-fonts",
+      "sha256": "0706cf4adb5fde7ece21e9d52c9e592c6b1826b62108744329f32ded4396e007",
+      "size": 121266769,
+      "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/parts-fonts.tar.zst"
+    },
+    {
+      "category": "apps",
+      "name": "parts-apps",
+      "sha256": "76e306b53ec3d5fc46b768c978e3e3ee04098de1b142522c2cc003f1d75b30b5",
+      "size": 17253317,
+      "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/parts-apps.tar.zst"
+    }
+  ],
+  "recipes": {
+    "revision": "d417507131d40880f3870c987f9ff65d90373a25",
+    "sha256": "266a09ed0595dd4c6f0ffd9f64b8a6d462fe6d9fea0a08456b32d94cc26adb1e",
+    "size": 151242,
+    "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/recipes.tar.zst"
+  },
+  "schema": 1,
+  "serial": 1,
+  "source": {
+    "commit": "02ca510a92b84c580ce905bee44c5a021996f87a",
+    "dirty": false,
+    "submodules": {
+      "blood": "91d4465bc173e138ad6c7a6c31d50d98bbe632d1",
+      "distro/builder": "70c907e022d7ffe4d321e7a2463ffa5a391a9acd",
+      "distro/contract": "1891b13a0cea45ec5c0f1d7ceaa52d0b40634e6e",
+      "docs/content": "26ac94872be678037d3d13cf352149d88e8113f8",
+      "docs/website": "4568e0a6173d2c41a6a39dd3cd20e76765b1e92c",
+      "recipes": "d417507131d40880f3870c987f9ff65d90373a25",
+      "testing/install-tests": "57a58c930fa667e4e0299d485defc266bdd1ae04",
+      "tools/ginux": "7c9fbee6dd73a43ace16239d369ac3692cf6ecfe",
+      "tools/gui": "aef02e79f1f901ea42312d49ee3c7ccee0dd2e75",
+      "tools/recab": "814351f75cbb42877e134ec780471b866c08dc06",
+      "tools/recagent": "a554d2040195a61976afadddcb0ae36a244e76b7",
+      "tools/recboot": "adae8198b43c29104a193b688328f7a77d163612",
+      "tools/recfirewall": "ea887c1532771c0fae1e16bcb413a8cae4bc5515",
+      "tools/recguest": "7c1f03bd228623f6be8f61dfd2248ebd370f3004",
+      "tools/recinit": "1a7acea7eb27236ad78bc7cc0af1079bb439b234",
+      "tools/recipe": "5651c2a7386179553b11e74bb6cec7d185c24a9b",
+      "tools/reciso": "9f30ff2c8815194f81849a412683b71b8b1f3833",
+      "tools/reclogin": "82fca3fef71dc5f30e6246e072346f54bc7b0f75",
+      "tools/recmcp": "e013fd277315bb8929be3628348c64e4ca589266",
+      "tools/recpart": "a32ba6cae719208f76203f1b6be1d052c4bfdd39",
+      "tools/recqemu": "46890ad90020c0c95ff0e23d9a34fd3f0e2fa782",
+      "tools/recsecret": "307bd57fbf391386f66dcbfb1d752a54a3219b62",
+      "tools/recshuttle": "e45d008d7e6efed948c1d29a2d298d8a09f8a088",
+      "tools/recstrap": "5e9adf8f893ea690a0b613664e3267483b6ecba4",
+      "tools/recuki": "df8a5a4945dc24dde60dec3f2c00f28dfcd1001a",
+      "tools/recupdate": "edb51ddcbc3d72b5c3158c29d514a1536b8c0906",
+      "tools/recweb": "eed85d8d4ae0f0eb4950b77013f3c4beaca1cbae",
+      "tools/release-key": "010030bfdb24297f1793a86d36ac039a18258d43",
+      "tools/tui": "3a555a4cbf0723b869f63f002cc73af787601d6a"
+    }
+  },
+  "sources": {
+    "sha256": "7770e1929bbc1e6147bfe10de0c2896b9227e1354219ced28066c8d0b057d454",
+    "size": 534392,
+    "url": "https://github.com/LevitateOS/releases/releases/download/bloodloss-1/SOURCES.txt"
+  },
+  "verification": {
+    "commit": "02ca510a92b84c580ce905bee44c5a021996f87a",
+    "gate": "pass",
+    "hardware": {
+      "machines": [
+        "intel-laptop",
+        "amd-laptop"
+      ],
+      "reason": "The real-hardware checklist records are missing. The release passed the short release list in virtual machines: start, install through the install screen, login, desktop session and start from disk.",
+      "records": "missing"
+    },
+    "kind": "full",
+    "report": "20261230T165758Z-02ca510a92b8"
+  },
+  "version": "1.4"
+}

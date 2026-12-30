@@ -1,0 +1,19 @@
+{
+  "commit": "c6448bf1dc5f52f092fd5fe307b00a576666cdaf",
+  "expires": "2027-02-13T17:58:51Z",
+  "issued": "2026-12-30T17:58:51Z",
+  "kind": "programs",
+  "number": 1,
+  "os": "bloodloss",
+  "recipes": [],
+  "schema_version": 1,
+  "serial": 1,
+  "source": {
+    "about": "Updates of the programs of BLOODLOSS",
+    "address": "https://github.com/LevitateOS/releases",
+    "keeper": "LevitateOS",
+    "name": "system",
+    "title": "BLOODLOSS",
+    "uses": []
+  }
+}
