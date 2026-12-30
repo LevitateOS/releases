@@ -1,24 +1,24 @@
 {
   "base": {
-    "sha256": "e591382f24ded4f31f74b15ab0a1897d16f07cfa06357ed9e3aad0c9858d84a0",
-    "size": 926055174,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/base.tar.zst"
+    "sha256": "7c35be727bd75c9fdd77f41666822108ffb8b3cf94aa09b0b2431c83ce1492f8",
+    "size": 925998673,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/base.tar.zst"
   },
   "boot": {
-    "sha256": "b35b426ba7bac3488570139541f9a477809697c4413a5262eaa4586d0e837e67",
-    "size": 37001768,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/boot.tar.zst"
+    "sha256": "1e40a8b37a9faede1da6ccf14a117c2a47bc3804be4499887a7361d188cfd023",
+    "size": 37001586,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-02-12T22:09:44Z",
-    "issued": "2026-12-29T22:09:44Z",
+    "expires": "2027-02-13T06:11:02Z",
+    "issued": "2026-12-30T06:11:02Z",
     "name": "stable"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "iso": {
-    "sha256": "9ff9fce6d02e74d0d8f20231cc42baafc64a3ba289caaab481f75e0588b2ab98",
-    "size": 1938493440,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/levitateos-1.4-x86_64.iso"
+    "sha256": "7739ebf069025ac848739c3bcbd0cdaee87f5db6c24ed6c5d580de2875d03c4e",
+    "size": 1938518016,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/levitateos-1.4-x86_64.iso"
   },
   "keys": [
     {
@@ -33,70 +33,70 @@
     {
       "category": "desktop",
       "name": "parts-desktop",
-      "sha256": "f938c55bb92fda04dea503f6eaf091c81aa0a37a2597e947cf6e51ee9aec5675",
-      "size": 546229250,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-desktop.tar.zst"
+      "sha256": "8af1f0b3a26ac747f764f5191f0ce68c3cd64b4ec1dc52722458924da446ded1",
+      "size": 547455459,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/parts-desktop.tar.zst"
     },
     {
       "category": "browser",
       "name": "parts-browser",
       "sha256": "3040667433a68b94d32e6ebaf6f12aae88035dd61d4b35f0b06ff77ec10bf7f3",
       "size": 98015041,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-browser.tar.zst"
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/parts-browser.tar.zst"
     },
     {
       "category": "system",
       "name": "parts-system",
-      "sha256": "937fa96c80bdd514d741fa5609cb5e1117e7d17e2a1b55b9246a0f8d7c69c8df",
-      "size": 78418980,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-system.tar.zst"
+      "sha256": "9e06c7573924bb86669dbdb21227c8ca5066e59ab2688191d941a2523b3382be",
+      "size": 76495760,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/parts-system.tar.zst"
     },
     {
       "category": "fonts",
       "name": "parts-fonts",
       "sha256": "0706cf4adb5fde7ece21e9d52c9e592c6b1826b62108744329f32ded4396e007",
       "size": 121266769,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-fonts.tar.zst"
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/parts-fonts.tar.zst"
     },
     {
       "category": "apps",
       "name": "parts-apps",
-      "sha256": "a737912e74650cf5a215edbbf1cbbe63bebde651f32a12ece4f930c83f29d415",
-      "size": 15375647,
-      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/parts-apps.tar.zst"
+      "sha256": "4c67d2914755f311b8ca179008522747678d475ea8aa3f0d93f20f438eef2a7a",
+      "size": 15381498,
+      "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/parts-apps.tar.zst"
     }
   ],
   "recipes": {
-    "revision": "8e5e7008969159dcd3f49ea1ca5d91c7bbb6eb32",
-    "sha256": "4e36b4f0220f45db531c8677aa5450d4c78bc78dfa05de9207c6c42af63eada0",
-    "size": 151928,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/recipes.tar.zst"
+    "revision": "33971a063b540022a4f65f64893938bf0ab8ef87",
+    "sha256": "4466394b5f3840e14b937f94cd05b74baa2163224c205b359bb2468bb03d40c7",
+    "size": 152269,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/recipes.tar.zst"
   },
   "schema": 1,
-  "serial": 6,
+  "serial": 7,
   "source": {
-    "commit": "9f3fe7c5c5688c8869474baded1035583a2b8527",
+    "commit": "dd2175085c5895601ce24f7afe9be40a28c0913a",
     "dirty": false,
     "submodules": {
-      "blood": "3663a5444e22ef05b9a5aa6592c10464181d4b45",
-      "distro/builder": "48bcab6b0fdade2890d0be5c8fcceb5f0ccfe487",
-      "distro/contract": "b7c675d3eae6c73316cf1f336f3ee188707bcdc1",
-      "docs/content": "b88aa97def1068cf73a0ee2163ada1d93d5e6a8d",
-      "docs/website": "aa12cf80eec8e35509f80e0b8578d2a643c1119e",
-      "recipes": "8e5e7008969159dcd3f49ea1ca5d91c7bbb6eb32",
-      "testing/install-tests": "805376350ecd6967e04c44d8f2ef177c69f7270e",
+      "blood": "883a8ff5d7a4f9927e9d49d0f7ce1488e800be4a",
+      "distro/builder": "2c3e92623e092b56a38d823c907c00f279213ccf",
+      "distro/contract": "6fc2bbac74cdd92414c53822b78339ba703e088b",
+      "docs/content": "8bf667b4e4e0ad01da644c4169c2fff2cbdb29da",
+      "docs/website": "4534d1805ba49d4f78599e154556bf5f53010265",
+      "recipes": "33971a063b540022a4f65f64893938bf0ab8ef87",
+      "testing/install-tests": "57a58c930fa667e4e0299d485defc266bdd1ae04",
       "tools/ginux": "6e30c24201f101ee103e2bef5269aef4b8efda65",
-      "tools/gui": "22d2fe62a99521db39c27c9295bf64a699844d02",
-      "tools/recab": "74152a8c91172c41e402ae1159f83f58c0fc6e6c",
+      "tools/gui": "aef02e79f1f901ea42312d49ee3c7ccee0dd2e75",
+      "tools/recab": "814351f75cbb42877e134ec780471b866c08dc06",
       "tools/recagent": "a554d2040195a61976afadddcb0ae36a244e76b7",
       "tools/recboot": "cf427e958aadefee0a1b750accdaa98d93121893",
       "tools/recfirewall": "ea887c1532771c0fae1e16bcb413a8cae4bc5515",
       "tools/recguest": "7c1f03bd228623f6be8f61dfd2248ebd370f3004",
       "tools/recinit": "1a7acea7eb27236ad78bc7cc0af1079bb439b234",
-      "tools/recipe": "10ec64a01697cffd54c44138e98fb332fb0eca95",
+      "tools/recipe": "5651c2a7386179553b11e74bb6cec7d185c24a9b",
       "tools/reciso": "9f30ff2c8815194f81849a412683b71b8b1f3833",
-      "tools/reclogin": "dc281f8257465bbedf6914c9056521e41717d3b7",
-      "tools/recmcp": "a2996b7ef89dc91ed1754cd9c1c298522b3d327b",
+      "tools/reclogin": "82fca3fef71dc5f30e6246e072346f54bc7b0f75",
+      "tools/recmcp": "e013fd277315bb8929be3628348c64e4ca589266",
       "tools/recpart": "a32ba6cae719208f76203f1b6be1d052c4bfdd39",
       "tools/recqemu": "46890ad90020c0c95ff0e23d9a34fd3f0e2fa782",
       "tools/recsecret": "702bff54c39f350cd02f94cfae4daff0a906fae2",
@@ -104,29 +104,29 @@
       "tools/recstrap": "5e9adf8f893ea690a0b613664e3267483b6ecba4",
       "tools/recuki": "df8a5a4945dc24dde60dec3f2c00f28dfcd1001a",
       "tools/recupdate": "edb51ddcbc3d72b5c3158c29d514a1536b8c0906",
-      "tools/recweb": "fe23775a49048a42a6aa954bb9633346ddf4b567",
+      "tools/recweb": "eed85d8d4ae0f0eb4950b77013f3c4beaca1cbae",
       "tools/release-key": "010030bfdb24297f1793a86d36ac039a18258d43",
       "tools/tui": "3a555a4cbf0723b869f63f002cc73af787601d6a"
     }
   },
   "sources": {
-    "sha256": "798f2fe3c3c5a0adf1fe61ac19a97eba24391937df57fec69b0f0196d4dc2dde",
-    "size": 528451,
-    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-6/SOURCES.txt"
+    "sha256": "87185594e36fd07712320dea29c5bd5aa0a18fc7d54722af24896b8afcdaa89b",
+    "size": 529250,
+    "url": "https://github.com/LevitateOS/releases/releases/download/levitateos-7/SOURCES.txt"
   },
   "verification": {
-    "commit": "9f3fe7c5c5688c8869474baded1035583a2b8527",
+    "commit": "dd2175085c5895601ce24f7afe9be40a28c0913a",
     "gate": "pass",
     "hardware": {
       "machines": [
         "intel-laptop",
         "amd-laptop"
       ],
-      "reason": "The real-hardware checklist records are missing. The release passed the short release list in virtual machines: install, start, login, desktop, and the update from 1.3 with two roots and with one.",
+      "reason": "The real-hardware checklist records are missing. The release passed the short release list in virtual machines: start, install, login, desktop, start from disk, and the updates from the published 1.4 and from 1.3 with two roots and with one.",
       "records": "missing"
     },
     "kind": "full",
-    "report": "20261229T213421Z-9f3fe7c5c568"
+    "report": "20261230T043130Z-dd2175085c58"
   },
   "version": "1.4"
 }
