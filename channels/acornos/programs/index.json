@@ -1,0 +1,19 @@
+{
+  "commit": "172dc60ea75f76a32b6fb7457d8bb235822607db",
+  "expires": "2027-02-13T10:26:05Z",
+  "issued": "2026-12-30T10:26:05Z",
+  "kind": "programs",
+  "number": 1,
+  "os": "acornos",
+  "recipes": [],
+  "schema_version": 1,
+  "serial": 3,
+  "source": {
+    "about": "Updates of the programs of AcornOS",
+    "address": "https://github.com/LevitateOS/releases",
+    "keeper": "LevitateOS",
+    "name": "system",
+    "title": "AcornOS",
+    "uses": []
+  }
+}

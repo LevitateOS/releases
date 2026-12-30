@@ -1,30 +1,30 @@
 {
   "base": {
-    "sha256": "8273b596608bb561d786ef5959fc6579643aa939894fabe46476f1056f3e2653",
-    "size": 822073976,
-    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/base.tar.zst"
+    "sha256": "80aa7b432c8bec7ad54e5b74406e156136b82e5ddc5c9398761d2e3632db10c1",
+    "size": 850173913,
+    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/base.tar.zst"
   },
   "boot": {
-    "sha256": "e947351738fc9c11b35bd04378a65d5cd68e6627635262259cf459c2b8f8ae3b",
-    "size": 25043579,
-    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/boot.tar.zst"
+    "sha256": "29f8a7edba2421f1167bbb7eea8264c5227bed031ffd2d1d60b53fd25c8334ba",
+    "size": 34499563,
+    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/boot.tar.zst"
   },
   "channel": {
-    "expires": "2027-01-29T15:51:01Z",
-    "issued": "2026-12-15T15:51:01Z",
+    "expires": "2027-02-13T10:26:04Z",
+    "issued": "2026-12-30T10:26:04Z",
     "name": "stable"
   },
   "container": {
-    "digest": "sha256:a96da7a99f6b4cf8dddda5e22d1d1e7d2b9e124610d94464ba018269d4aa57d7",
-    "sha256": "2d2706b454ecde9767b8903b7858bb318b3ed4b6ec275766c607f50db0c8058c",
-    "size": 148110848,
-    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/acornoci.oci.tar"
+    "digest": "sha256:90557b51269fbcebacfaec9b6cc91e5fc444baa9574032cc56c123f33c97b8ef",
+    "sha256": "1e1e51209103151db4855a1e6778e0ff9e4d04b85c972a5509ceaa5e787f7a8a",
+    "size": 179974656,
+    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/acornoci.oci.tar"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-30",
   "iso": {
-    "sha256": "891554f7aabee80337cd8c07944c5a5ec0907465876492323ecf05c0b3a5ccef",
-    "size": 1437896704,
-    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/acornos-x86_64.iso"
+    "sha256": "0cd5c17c8f6d9711ebbe8f4eec09c4f42f65d2be7a6f6c7867e5860c386e2759",
+    "size": 1652822016,
+    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/acornos-1.4-x86_64.iso"
   },
   "keys": [
     {
@@ -33,92 +33,106 @@
       "role": "release"
     }
   ],
-  "notes": "https://levitateos.org/releases/acornos/1.1",
+  "notes": "https://levitateos.org/releases/acornos/1.4",
   "os": "acornos",
   "parts": [
     {
       "category": "desktop",
       "name": "parts-desktop",
-      "sha256": "22bd4775c85a0677abcc9051363d2e60bf7aaf474eb8c495a0e840ceefe940ee",
-      "size": 414879547,
-      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/parts-desktop.tar.zst"
+      "sha256": "72f3f6a13b1a5d973e2f08077663d5b1096bdb68b124e8849e94b8dbaaad1fc2",
+      "size": 540705542,
+      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/parts-desktop.tar.zst"
     },
     {
       "category": "browser",
       "name": "parts-browser",
-      "sha256": "1eb131a6fb96ee443832318bb70c1addcd944316bceb6f2293d3606774ddd308",
-      "size": 102767618,
-      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/parts-browser.tar.zst"
+      "sha256": "c12b8cdfbb8198767d75bfc2620234339e0354fabc8ec6ee43e0d15cddb5cec5",
+      "size": 111606634,
+      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/parts-browser.tar.zst"
     },
     {
       "category": "system",
       "name": "parts-system",
-      "sha256": "34a996d491f00fe4312023a30e7c44c63cba02498549041dc280f20dc920cdce",
-      "size": 77806849,
-      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/parts-system.tar.zst"
+      "sha256": "38514468d7e773c50ba6c7f6d5be96c9263aea5c4504b12d8bad2eac68e519df",
+      "size": 98033632,
+      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/parts-system.tar.zst"
     },
     {
       "category": "fonts",
       "name": "parts-fonts",
-      "sha256": "a58d7eea5c65c2fee4a480fb63de1f008b317415e01b4030619a7dda817157e4",
-      "size": 115913171,
-      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/parts-fonts.tar.zst"
+      "sha256": "cf89e7d81f3e070d7edfa54041d17f4d04df311f861aa110d6c5e988622ba9c3",
+      "size": 129606340,
+      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/parts-fonts.tar.zst"
     },
     {
       "category": "apps",
       "name": "parts-apps",
-      "sha256": "53b9f87cbf99bf5d87e22fe4ac27dba1e128e48621578fbdc4979bd7d3aaa3d4",
-      "size": 18392013,
-      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/parts-apps.tar.zst"
+      "sha256": "d1dd4d49e282e6a5aa6680a4d95b18f0aba3d8a4103ae0f54212a464e19c09dd",
+      "size": 18877320,
+      "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/parts-apps.tar.zst"
     }
   ],
   "recipes": {
-    "revision": "7ad84ac118ec7ffd06154850bad6ffec61a0b065",
-    "sha256": "a63b89d992965f46e4fec60a83737dac911ee1fd69e1c3b44fb57dabb50f4e3c",
-    "size": 126532,
-    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/recipes.tar.zst"
+    "revision": "59413a89b6afa05d1a394e87f11aa5dd13e7c8e7",
+    "sha256": "f8b5fee09a679b610451834361ab79fd6a834f5e3e44b2c1867aaaa2548da3f4",
+    "size": 148447,
+    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/recipes.tar.zst"
   },
   "schema": 1,
-  "serial": 2,
+  "serial": 3,
   "source": {
-    "commit": "7a79a8ad73cf890e2cbb65d71d4c8ddaac7bb745",
+    "commit": "93ef0c62f1c36d2f5bfb82d4d7d699b15752034a",
     "dirty": false,
     "submodules": {
-      "distro/builder": "3cd76aef8b11e994a44c8b42944482d9f5060edb",
-      "distro/contract": "b96da9df0c92ee771a02d280e6fdd88e13d80c78",
-      "docs/content": "355fb29fb75233a24c34a489971a6d11c25b043f",
-      "docs/website": "4f493c84ad9d2fd58a328951b68f384c3fdf9ae5",
-      "recipes": "7ad84ac118ec7ffd06154850bad6ffec61a0b065",
-      "testing/install-tests": "75f54c577d073b3d210181425dd7d662c18d7e50",
-      "tools/ginux": "f9b1e7d55d1cf8262f9d60ff34c486a07bde4042",
-      "tools/gui": "6edccdd79ec3c06c9529656748ce58200ff1e130",
-      "tools/recab": "2b77765bbd4a5f3e120dbb6aac03df8b6dc18461",
-      "tools/recboot": "361c997c50846d4b2654c0cf148312f96ad5f33b",
-      "tools/recguest": "4cb636082ec662dfc96d34b7c5613790e42129b5",
-      "tools/recinit": "ef592b1c5063fc7f1ba884dcdc70ff8af1aebc18",
-      "tools/recipe": "21a8d1db67be8380eb53ffe9d4828c90615b0bea",
-      "tools/reciso": "6ef2997811e1868a66038a641c109b59302dba3d",
-      "tools/reclogin": "91d157b7142efa51ffdffed4695fbefb1bbf12da",
-      "tools/recpart": "1b54e9743c298c7eb06a803fbfec0194ad56f67e",
-      "tools/recqemu": "1c8fc332636a129abde98b26be63468f4acc3e27",
-      "tools/recshuttle": "dfe9ef12ea7ba3956738a4e05df6a16630808f4e",
-      "tools/recstrap": "c506d604a3694465fb6aa15217fb19fcd8ce72d6",
-      "tools/recuki": "d3ba20b09a1059f24fe9903eea8ed0c01ba0c039",
-      "tools/recupdate": "e82d4b42aa4f590d396450ef7d50157ca0f75dfb",
-      "tools/recweb": "8b7da59a915da823a6ba8a8ae7bb7aafa54cf27e",
-      "tools/release-key": "65b554fa9dbaeabcc8a03da1a6cb614db92f40ed",
-      "tools/tui": "1df318fa730dd2d42ce30dc9e54a1d8eb112069e"
+      "blood": "864c0f75ac9ada0a573ae604bc6e5f726170b036",
+      "distro/builder": "70c907e022d7ffe4d321e7a2463ffa5a391a9acd",
+      "distro/contract": "1891b13a0cea45ec5c0f1d7ceaa52d0b40634e6e",
+      "docs/content": "6175141922c3af3518e780aaf58ec933ee021c6d",
+      "docs/website": "4951b5b58775b714ec7f32fddc04d01ee0dcb810",
+      "recipes": "59413a89b6afa05d1a394e87f11aa5dd13e7c8e7",
+      "testing/install-tests": "57a58c930fa667e4e0299d485defc266bdd1ae04",
+      "tools/ginux": "7c9fbee6dd73a43ace16239d369ac3692cf6ecfe",
+      "tools/gui": "aef02e79f1f901ea42312d49ee3c7ccee0dd2e75",
+      "tools/recab": "814351f75cbb42877e134ec780471b866c08dc06",
+      "tools/recagent": "a554d2040195a61976afadddcb0ae36a244e76b7",
+      "tools/recboot": "4710930ae1727f50811b1942097d65a5a2e552c5",
+      "tools/recfirewall": "ea887c1532771c0fae1e16bcb413a8cae4bc5515",
+      "tools/recguest": "7c1f03bd228623f6be8f61dfd2248ebd370f3004",
+      "tools/recinit": "1a7acea7eb27236ad78bc7cc0af1079bb439b234",
+      "tools/recipe": "5651c2a7386179553b11e74bb6cec7d185c24a9b",
+      "tools/reciso": "9f30ff2c8815194f81849a412683b71b8b1f3833",
+      "tools/reclogin": "82fca3fef71dc5f30e6246e072346f54bc7b0f75",
+      "tools/recmcp": "e013fd277315bb8929be3628348c64e4ca589266",
+      "tools/recpart": "a32ba6cae719208f76203f1b6be1d052c4bfdd39",
+      "tools/recqemu": "46890ad90020c0c95ff0e23d9a34fd3f0e2fa782",
+      "tools/recsecret": "307bd57fbf391386f66dcbfb1d752a54a3219b62",
+      "tools/recshuttle": "e45d008d7e6efed948c1d29a2d298d8a09f8a088",
+      "tools/recstrap": "5e9adf8f893ea690a0b613664e3267483b6ecba4",
+      "tools/recuki": "df8a5a4945dc24dde60dec3f2c00f28dfcd1001a",
+      "tools/recupdate": "edb51ddcbc3d72b5c3158c29d514a1536b8c0906",
+      "tools/recweb": "eed85d8d4ae0f0eb4950b77013f3c4beaca1cbae",
+      "tools/release-key": "010030bfdb24297f1793a86d36ac039a18258d43",
+      "tools/tui": "3a555a4cbf0723b869f63f002cc73af787601d6a"
     }
   },
   "sources": {
-    "sha256": "96d595f033f1d775c734db8e3b7624bdd848e04186ebd9d894b3146c8050bde9",
-    "size": 464008,
-    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-2/SOURCES.txt"
+    "sha256": "f6751da13e5d15799e7d7c094ca7585cb0538b184cf5248459ab5910d7751e86",
+    "size": 465143,
+    "url": "https://github.com/LevitateOS/releases/releases/download/acornos-3/SOURCES.txt"
   },
   "verification": {
-    "gate": "overridden",
-    "reason": "Release-level gate not run; release-media, test-install-base and desktop-boot smoke scenarios passed on this exact build; the installed desktop and other scenarios were not run before publishing.",
-    "report": null
+    "commit": "93ef0c62f1c36d2f5bfb82d4d7d699b15752034a",
+    "gate": "pass",
+    "hardware": {
+      "machines": [
+        "intel-laptop",
+        "amd-laptop"
+      ],
+      "reason": "The real-hardware checklist records are missing. The release passed the short release list in virtual machines: start, install through the install screen, login, desktop session and start from disk; AcornOCI passed its container test. The update from 1.1 was not run.",
+      "records": "missing"
+    },
+    "kind": "full",
+    "report": "20261230T094608Z-93ef0c62f1c3"
   },
-  "version": "1.1"
+  "version": "1.4"
 }
