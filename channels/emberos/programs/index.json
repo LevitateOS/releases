@@ -1,0 +1,19 @@
+{
+  "commit": "aa60f8d72cb7fb67e29bf42bb726da8f824337d4",
+  "expires": "2027-02-13T02:11:58Z",
+  "issued": "2026-12-30T02:11:58Z",
+  "kind": "programs",
+  "number": 1,
+  "os": "emberos",
+  "recipes": [],
+  "schema_version": 1,
+  "serial": 5,
+  "source": {
+    "about": "Updates of the programs of EmberOS",
+    "address": "https://github.com/LevitateOS/releases",
+    "keeper": "LevitateOS",
+    "name": "system",
+    "title": "EmberOS",
+    "uses": []
+  }
+}
