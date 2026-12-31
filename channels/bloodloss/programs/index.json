@@ -1,11 +1,78 @@
 {
-  "commit": "c6448bf1dc5f52f092fd5fe307b00a576666cdaf",
-  "expires": "2027-02-13T17:58:51Z",
-  "issued": "2026-12-30T17:58:51Z",
+  "commit": "b4db3570d5344af9e5d7b53a2c97b22774596700",
+  "expires": "2027-02-14T01:02:08Z",
+  "issued": "2026-12-31T01:02:08Z",
   "kind": "programs",
-  "number": 1,
+  "number": 2,
   "os": "bloodloss",
-  "recipes": [],
+  "recipes": [
+    {
+      "about": {
+        "category": "utilities",
+        "details": "reclogin, the login screen of BLOODLOSS: it lists the people who use this computer, asks for the password through the system's own login rules, and starts the desktop they choose. It draws straight to the screen, on console 7; the text logins on consoles 1 to 6 stay. Removing it leaves the text logins.",
+        "homepage": "https://github.com/LevitateOS/reclogin",
+        "keeps": [],
+        "kind": "system",
+        "libc": [
+          "glibc"
+        ],
+        "license": "(MIT OR Apache-2.0) AND OFL-1.1",
+        "steps": {
+          "build": "Unpacks it and keeps the programs, the login page, the login rules (PAM), the settings file, the service, the accounts, the BLOODLOSS brand files and the guest session's files.",
+          "download": "Downloads the pinned BLOODLOSS login-screen prebuilt archive and checks its SHA-256.",
+          "install": "Publishes the system tree for Recipe to write into the system root, with a receipt, and starts the login screen at boot."
+        },
+        "systems": [
+          "bloodloss"
+        ]
+      },
+      "build_deps": [],
+      "date": "2026-12-31",
+      "deps": [
+        "desktop-libs"
+      ],
+      "description": "reclogin, the login screen of BLOODLOSS",
+      "files": [
+        {
+          "bytes": 4490,
+          "path": "login-screen-bloodloss.rhai",
+          "sha256": "244a4c01e975fa6689b93f05916bafc4bbbf7b57ab0df026c780c77ed6be8606"
+        }
+      ],
+      "functions": [
+        "build"
+      ],
+      "min_serial": 1,
+      "name": "login-screen-bloodloss",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 16777216,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 1800
+      },
+      "notes": "",
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "build",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "2026.12.31"
+    }
+  ],
   "schema_version": 1,
   "serial": 1,
   "source": {
