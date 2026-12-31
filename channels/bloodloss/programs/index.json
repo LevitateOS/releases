@@ -1,9 +1,9 @@
 {
-  "commit": "b4db3570d5344af9e5d7b53a2c97b22774596700",
-  "expires": "2027-02-14T01:02:08Z",
-  "issued": "2026-12-31T01:02:08Z",
+  "commit": "a780e5c4f5e1b4fe9c14ebbaa058d98f26404802",
+  "expires": "2027-02-14T01:23:51Z",
+  "issued": "2026-12-31T01:23:51Z",
   "kind": "programs",
-  "number": 2,
+  "number": 3,
   "os": "bloodloss",
   "recipes": [
     {
@@ -71,6 +71,56 @@
       ],
       "upstream": null,
       "version": "2026.12.31"
+    },
+    {
+      "about": {
+        "category": "utilities",
+        "details": "Recipe installs, updates and removes the software of this system, and builds it in a closed room of its own.",
+        "homepage": "https://github.com/LevitateOS/recipe",
+        "kind": "system",
+        "license": "MIT OR Apache-2.0",
+        "part_of_system": true
+      },
+      "build_deps": [],
+      "date": "2026-12-31",
+      "deps": [],
+      "description": "The package manager of this system",
+      "files": [
+        {
+          "bytes": 2951,
+          "path": "recipe.rhai",
+          "sha256": "a35a117a6a61fc4335cc8ca7c958a0df62928dd7adb45cb04885c093130a107c"
+        }
+      ],
+      "functions": [],
+      "min_serial": 1,
+      "name": "recipe",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 67108864,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 3600
+      },
+      "notes": "",
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "0.6.1"
     }
   ],
   "schema_version": 1,
