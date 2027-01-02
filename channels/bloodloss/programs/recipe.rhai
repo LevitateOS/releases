@@ -20,12 +20,12 @@ const ABOUT = #{
     license: "MIT OR Apache-2.0",
 };
 
-const PACKAGE = #{ name: "recipe", version: "0.6.2", description: "The package manager of this system" };
+const PACKAGE = #{ name: "recipe", version: "0.6.3", description: "The package manager of this system" };
 
 const SOURCES = #{
     program: #{
-        url: "https://github.com/LevitateOS/prebuilt/releases/download/own-recipe-8a04d8679781e486/recipe.tar.gz",
-        sha256: "8a04d8679781e486f8bfa39f52ec15b3c65bb937a099d29387a6399a5fe9e61c",
+        url: "https://github.com/LevitateOS/prebuilt/releases/download/own-recipe-5fa9cda261c89299/recipe.tar.gz",
+        sha256: "5fa9cda261c89299d53b49dafe03e38750446977181adb9ccab2a4567e5908e8",
         strip: false,
     },
 };
