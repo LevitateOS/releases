@@ -1,9 +1,9 @@
 {
-  "commit": "f5003cc4f0867ca7e14154fb65911ecc1a21569c",
-  "expires": "2027-02-16T03:07:59Z",
-  "issued": "2027-01-02T03:07:59Z",
+  "commit": "6eabdc68a2c9e74b069a21e0428bded9c4f12be7",
+  "expires": "2027-02-16T14:25:51Z",
+  "issued": "2027-01-02T14:25:51Z",
   "kind": "programs",
-  "number": 5,
+  "number": 6,
   "os": "bloodloss",
   "recipes": [
     {
@@ -89,7 +89,7 @@
         {
           "bytes": 2951,
           "path": "recipe.rhai",
-          "sha256": "c007bdc3cf8e5f954baa2c0ea3e67f4234a88fd0cd8dba3787fd3ce5082f6734"
+          "sha256": "7f5bdc0782af6ba67a8184930bb73489452c56b48616bf2dd0d4a1eef5a37d46"
         }
       ],
       "functions": [],
@@ -120,7 +120,7 @@
         "cleanup"
       ],
       "upstream": null,
-      "version": "0.6.3"
+      "version": "0.7.1"
     }
   ],
   "schema_version": 1,
