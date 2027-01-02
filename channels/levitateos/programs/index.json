@@ -1,11 +1,62 @@
 {
-  "commit": "3ef101844df10f30d8605f38a8aaaaf7ce6c78ca",
-  "expires": "2027-02-13T06:11:03Z",
-  "issued": "2026-12-30T06:11:03Z",
+  "commit": "58ecc59a8456da5ea9f58379ec9ae38c0ea9400c",
+  "expires": "2027-02-16T01:42:35Z",
+  "issued": "2027-01-02T01:42:35Z",
   "kind": "programs",
-  "number": 2,
+  "number": 3,
   "os": "levitateos",
-  "recipes": [],
+  "recipes": [
+    {
+      "about": {
+        "category": "utilities",
+        "details": "Recipe installs, updates and removes the software of this system, and builds it in a closed room of its own.",
+        "homepage": "https://github.com/LevitateOS/recipe",
+        "kind": "system",
+        "license": "MIT OR Apache-2.0",
+        "part_of_system": true
+      },
+      "build_deps": [],
+      "date": "2027-01-02",
+      "deps": [],
+      "description": "The package manager of this system",
+      "files": [
+        {
+          "bytes": 2951,
+          "path": "recipe.rhai",
+          "sha256": "52870a17f543b51aaf7efd7d3e1d185c237fe68c1b9fd3e61a40f1fee1b2a6b6"
+        }
+      ],
+      "functions": [],
+      "min_serial": 7,
+      "name": "recipe",
+      "needs": {
+        "defines": {},
+        "inputs": {},
+        "memory_mib": 2048,
+        "network": [
+          "github.com:443",
+          "objects.githubusercontent.com:443",
+          "release-assets.githubusercontent.com:443"
+        ],
+        "network_max_bytes": 67108864,
+        "outputs": {
+          "system": "directory"
+        },
+        "storage_max_bytes": null,
+        "storage_max_objects": 16384,
+        "timeout_secs": 3600
+      },
+      "notes": "",
+      "runs_in": "host",
+      "steps": [
+        "download",
+        "install",
+        "cleanup"
+      ],
+      "upstream": null,
+      "version": "0.6.1"
+    }
+  ],
   "schema_version": 1,
   "serial": 7,
   "source": {
